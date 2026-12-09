@@ -164,7 +164,7 @@ export default function Home() {
                         <line x1="8" x2="8" y1="2" y2="6" />
                         <line x1="3" x2="21" y1="10" y2="10" />
                       </svg>
-                      <span>17th - 18th December, 2026</span>
+                      <span>13th - 14th December, 2026</span>
                     </p>
                   </div>
                 </div>
@@ -230,7 +230,7 @@ export default function Home() {
                         <line x1="8" x2="8" y1="2" y2="6" />
                         <line x1="3" x2="21" y1="10" y2="10" />
                       </svg>
-                      <span>9th - 11th December, 2026</span>
+                      <span>17th - 18th December, 2026</span>
                     </p>
                   </div>
                 </div>
